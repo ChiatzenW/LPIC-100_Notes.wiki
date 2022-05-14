@@ -1,0 +1,1 @@
+- print resolved symbolic links or cannonical file names
