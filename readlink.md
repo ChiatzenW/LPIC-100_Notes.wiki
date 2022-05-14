@@ -1,1 +1,1 @@
-- print resolved symbolic links or cannonical file names
+- print resolved symbolic links (soft links) or cannonical file names
