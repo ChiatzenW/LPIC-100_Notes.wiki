@@ -1,4 +1,6 @@
 # Fille Management
+#### Compression
+
 ## Linking stuff
 #### ln
 - creates hard links. `ln SOURCE LINK`.
